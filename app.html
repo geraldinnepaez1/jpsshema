@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La app de JPS Shemá | Devocionales, retos y discipulado</title>
+<meta name="description" content="La app de la iglesia cristiana JPS Shemá en Acacías, Meta: devocionales diarios, retos y puntos, discipulado, Shemá Kids y áreas de servicio. Para hombres, mujeres, jóvenes y niños. Se instala gratis desde el navegador.">
+<link rel="canonical" href="https://jpsshema.com/app.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="La app de JPS Shemá">
+<meta property="og:description" content="Devocionales, retos, puntos, discipulado y servicio. Para toda la familia.">
+<meta property="og:url" content="https://jpsshema.com/app.html">
+<meta property="og:image" content="https://jpsshema.com/app/cel-inicio.png">
+<meta name="theme-color" content="#070f30">
+<link rel="icon" href="logo-jps.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--b100:#e0e9ff;--b200:#c5d6ff;--b300:#9fbaff;--b600:#2553d6;--b700:#1d40b0;--b950:#070f30;
+  --azul:#2898ee;--cian:#22d3ee;--violeta:#8b5cf6;--glow:#38bdf8;--blanco:#fafafa;
+  --grad:linear-gradient(100deg,#6f97ff,#38bdf8,#8b5cf6);--glass:rgba(255,255,255,.045);--gb:rgba(159,186,255,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--b950);color:var(--blanco);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(600px 500px at 0% 0%,rgba(34,211,238,.18),transparent 70%),radial-gradient(700px 600px at 100% 30%,rgba(139,92,246,.2),transparent 70%),radial-gradient(600px 500px at 30% 100%,rgba(40,152,238,.15),transparent 70%)}
+header,main,footer{position:relative;z-index:1}
+header{position:sticky;top:0;z-index:50;background:rgba(7,15,48,.75);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(159,186,255,.1)}
+.nav{max-width:1150px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.4rem}
+.nav img{height:34px}
+.nav a.volver{color:var(--b200);font-size:.92rem;font-weight:500}
+.wrap{max-width:1150px;margin:0 auto;padding:0 1.4rem}
+section{padding:5rem 0}
+.eyebrow{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--cian);margin-bottom:.9rem}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:700}
+.lead{color:var(--b200);font-size:1.08rem;font-weight:300;max-width:600px;margin-top:1.1rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;padding:.95rem 1.9rem;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn-p{background:linear-gradient(120deg,var(--b700),var(--azul) 60%,var(--glow));color:#fff;box-shadow:0 8px 30px rgba(40,152,238,.45)}
+.btn-p:hover{transform:translateY(-3px)}
+.btn-g{background:var(--glass);border:1px solid var(--gb);color:var(--b100)}
+.btn-g:hover{border-color:var(--glow);transform:translateY(-3px)}
+.ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding-top:4rem}
+.phones{display:flex;justify-content:center;gap:1rem}
+.phones img{width:48%;max-width:260px;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.phones img:nth-child(2){margin-top:3.5rem}
+.publico{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.pcard{background:var(--glass);border:1px solid var(--gb);border-radius:20px;padding:1.4rem;text-align:center}
+.pcard .e{font-size:2.2rem}
+.pcard h3{margin:.4rem 0 .2rem;font-size:1.15rem}
+.pcard p{color:var(--b300);font-size:.9rem}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;margin-top:4.5rem}
+.feat.inv .txt{order:2}
+.feat .ph{display:flex;justify-content:center}
+.feat .ph img{width:70%;max-width:290px;filter:drop-shadow(0 30px 60px rgba(0,0,0,.55))}
+.feat ul{list-style:none;margin-top:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.feat li{color:var(--b200);padding-left:1.7rem;position:relative}
+.feat li:before{content:"✦";position:absolute;left:0;color:var(--cian)}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;padding:.3rem .8rem;border-radius:999px;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);color:var(--b100);margin-bottom:.8rem}
+.instalar{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.5rem}
+.paso{background:var(--glass);border:1px solid var(--gb);border-radius:22px;padding:1.8rem}
+.paso h3{font-size:1.2rem;margin-bottom:.9rem}
+.paso ol{padding-left:1.2rem;color:var(--b200);display:flex;flex-direction:column;gap:.5rem}
+.paso b{color:#fff}
+.banda{margin-top:3rem;text-align:center;border-radius:28px;padding:3rem 1.5rem;background:linear-gradient(120deg,rgba(34,211,238,.14),rgba(40,152,238,.16),rgba(139,92,246,.24));border:1px solid rgba(56,189,248,.3)}
+.banda .ctas{justify-content:center}
+.nota{font-size:.78rem;color:var(--b300);margin-top:1rem;text-align:center}
+footer{text-align:center;padding:2.5rem 1.4rem 8rem;color:var(--b300);font-size:.88rem;border-top:1px solid rgba(159,186,255,.08)}
+footer a.pi{display:inline-flex;align-items:center;gap:.8rem;margin-top:1rem;padding:.8rem 1.3rem;border-radius:999px;background:linear-gradient(110deg,rgba(34,211,238,.14),rgba(139,92,246,.22));border:1px solid rgba(56,189,248,.35);color:var(--b100)}
+footer a.pi img{height:30px;width:30px;border-radius:9px;background:#fff;padding:3px}
+footer a.pi b{color:#fff}
+.wa{position:fixed;right:1.4rem;bottom:1.4rem;z-index:60;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#10b981,#059669);box-shadow:0 8px 30px rgba(16,185,129,.5)}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:900px){
+  .hero,.feat,.instalar{grid-template-columns:1fr}
+  .feat.inv .txt{order:0}
+  .publico{grid-template-columns:1fr 1fr}
+  section{padding:3.5rem 0}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header>
+  <div class="nav">
+    <a href="index.html"><img src="logo-shema-blanco.png" alt="JPS Shemá"></a>
+    <a class="volver" href="index.html">← Volver al inicio</a>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">La app de JPS Shemá</div>
+      <h1>Tu vida con Dios, <span class="grad">todos los días</span></h1>
+      <p class="lead">Devocionales, retos, puntos, discipulado y servicio en un solo lugar. Es gratis, es de la iglesia y se instala en segundos desde tu celular, sin tienda de apps.</p>
+      <div class="ctas">
+        <a class="btn btn-p" href="https://pastoreointeligente.com/entrar/registro" target="_blank" rel="noopener">Crear mi cuenta ✦</a>
+        <a class="btn btn-g" href="https://pastoreointeligente.com/entrar" target="_blank" rel="noopener">Ya tengo cuenta · Entrar</a>
+      </div>
+    </div>
+    <div class="phones">
+      <img src="app/cel-inicio.png" alt="Pantalla de inicio de la app">
+      <img src="app/cel-retos.png" alt="Retos y puntos en la app">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:1rem">
+  <div class="wrap">
+    <div class="eyebrow">Para toda la familia</div>
+    <h2>Hay un lugar <span class="grad">para cada persona</span></h2>
+    <div class="publico">
+      <div class="pcard"><div class="e">👨</div><h3>Hombres</h3><p>Su propio espacio en Zonas Shemá.</p></div>
+      <div class="pcard"><div class="e">👩</div><h3>Mujeres</h3><p>Su propio espacio en Zonas Shemá.</p></div>
+      <div class="pcard"><div class="e">🔥</div><h3>Jóvenes</h3><p>Zona Joven Shemá, de 12 a 20 años.</p></div>
+      <div class="pcard"><div class="e">🧒</div><h3>Niños</h3><p>Shemá Kids, de la mano de sus papás.</p></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <span class="tag">📖 Devocionales</span>
+        <h2>Un devocional nuevo <span class="grad">cada día</span></h2>
+        <p class="lead">Cada mes trae un tema y una ruta diaria para tu etapa de vida. Lees, oras y compartes lo que Dios te habla.</p>
+        <ul><li>Lectura bíblica y versículo para recordar</li><li>Tu mes con Dios en un calendario</li><li>Muro para compartir lo que Dios te habla</li></ul>
+      </div>
+      <div class="ph"><img src="app/cel-devocional.png" alt="Devocional del día en la app"></div>
+    </div>
+
+    <div class="feat inv">
+      <div class="txt">
+        <span class="tag">🔥 Retos y puntos</span>
+        <h2>Crece y <span class="grad">sube de nivel</span></h2>
+        <p class="lead">Cada semana hay retos para vivir tu fe: leer, orar, invitar a alguien, servir. Cada reto suma puntos, insignias y días seguidos.</p>
+        <ul><li>Puntos por cada reto cumplido</li><li>Niveles e insignias</li><li>Tu racha de días seguidos</li></ul>
+      </div>
+      <div class="ph"><img src="app/cel-retos.png" alt="Retos y puntos en la app"></div>
+    </div>
+
+    <div class="feat" id="discipulado">
+      <div class="txt">
+        <span class="tag">🌱 Discipulado</span>
+        <h2>Tu primer paso hacia <span class="grad">la Escuela de Formación</span></h2>
+        <p class="lead">Para entrar a la Escuela de Formación, primero haces el discipulado en la app. Avanzas lección por lección, a tu ritmo, y tus pastores ven tu avance.</p>
+        <ul><li>Fundamentos de la fe paso a paso</li><li>Avanza a tu ritmo desde el celular</li><li>Al terminar, sigues a la Escuela de Formación</li></ul>
+        <div class="ctas"><a class="btn btn-p" href="https://pastoreointeligente.com/entrar" target="_blank" rel="noopener">Empezar el discipulado →</a></div>
+      </div>
+      <div class="ph"><img src="app/cel-discipulado.png" alt="Discipulado en la app"></div>
+    </div>
+
+    <div class="feat inv" id="servir">
+      <div class="txt">
+        <span class="tag">🤲 Quiero servir</span>
+        <h2>Pon tus dones <span class="grad">al servicio de Dios</span></h2>
+        <p class="lead">En la Zona de Servicio de Zonas Shemá eliges dónde servir y te inscribes: evangelismo, alabanza, bienvenida, Shemá Kids y más.</p>
+        <ul><li>Inscríbete en el área que te llama</li><li>Lee los requisitos para servir</li><li>Recibe tus turnos y avisos</li></ul>
+        <div class="ctas"><a class="btn btn-p" href="https://pastoreointeligente.com/zonas/servicio" target="_blank" rel="noopener">Quiero servir →</a></div>
+      </div>
+      <div class="ph"><img src="app/cel-servir.png" alt="Zona de servicio en la app"></div>
+    </div>
+  </div>
+</section>
+
+<section id="descargar" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="eyebrow">Descarga la app</div>
+    <h2>Instálala en <span class="grad">tu celular</span></h2>
+    <p class="lead">No ocupa espacio ni necesitas tienda de apps. Abre el enlace, crea tu cuenta y agrégala a tu pantalla de inicio.</p>
+    <div class="instalar">
+      <div class="paso">
+        <h3>📱 En iPhone</h3>
+        <ol>
+          <li>Abre <b>pastoreointeligente.com/entrar</b> en <b>Safari</b>.</li>
+          <li>Toca el botón <b>Compartir</b> (el cuadrado con la flecha).</li>
+          <li>Elige <b>Agregar a inicio</b>.</li>
+        </ol>
+      </div>
+      <div class="paso">
+        <h3>🤖 En Android</h3>
+        <ol>
+          <li>Abre <b>pastoreointeligente.com/entrar</b> en <b>Chrome</b>.</li>
+          <li>Toca el menú <b>⋮</b> arriba a la derecha.</li>
+          <li>Elige <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="banda">
+      <h2>¿Listo para empezar?</h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto">Crea tu cuenta con tu número de WhatsApp. Si tienes dudas, Samuel te ayuda.</p>
+      <div class="ctas">
+        <a class="btn btn-p" href="https://pastoreointeligente.com/entrar/registro" target="_blank" rel="noopener">Crear mi cuenta ✦</a>
+        <a class="btn btn-g" href="https://wa.me/573143159851?text=Hola%20Samuel%20%F0%9F%91%8B%20necesito%20ayuda%20para%20entrar%20a%20la%20app%20de%20JPS%20Shem%C3%A1" target="_blank" rel="noopener">Pedir ayuda a Samuel 💬</a>
+      </div>
+    </div>
+    <p class="nota">Las pantallas son de referencia, con datos de ejemplo.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>© <span id="y"></span> JPS Shemá · Iglesia cristiana en Acacías, Meta</div>
+  <a class="pi" href="https://pastoreointeligente.com/" target="_blank" rel="noopener"><img src="app/pastoreo-emblema.png" alt="">La app funciona con <b>Pastoreo Inteligente</b> · Descubre cómo ✦</a>
+</footer>
+
+<a class="wa" href="https://wa.me/573143159851?text=Hola%20Samuel%20%F0%9F%91%8B%20quiero%20saber%20m%C3%A1s%20de%20la%20app%20de%20JPS%20Shem%C3%A1" target="_blank" rel="noopener" aria-label="Habla con Samuel por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c-.01 5.45-4.45 9.87-9.9 9.87zm8.42-18.29A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.9 11.9 0 0 0 5.68 1.44h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.4z"/></svg></a>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>

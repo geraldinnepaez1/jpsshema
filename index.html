@@ -3,16 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JPS Shemá — Iglesia Cristiana en Acacías, Meta</title>
-<meta name="description" content="JPS Shemá es una iglesia cristiana en Acacías, Meta. Predicamos el evangelio de Jesús: ¡su amor revoluciona el mundo! Reuniones miércoles 7pm y domingos 10am.">
+<title>JPS Shemá | Iglesia cristiana en Acacías, Meta</title>
+<meta name="description" content="JPS Shemá es una iglesia cristiana en Acacías, Meta. Reuniones los miércoles de 7 a 9 p. m. y los domingos de 10 a. m. a 1 p. m. en el Auditorio Cofrem, Calle 11 #24-05. Grupos para adolescentes y jóvenes adultos.">
+<meta name="keywords" content="iglesia cristiana Acacías, iglesia cristiana en Acacías Meta, iglesia en Acacías, JPS Shemá, iglesia evangélica Acacías, Meta, Colombia">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jpsshema.com/">
+<meta name="geo.region" content="CO-MET">
+<meta name="geo.placename" content="Acacías, Meta">
+<meta name="theme-color" content="#070f30">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="JPS Shemá">
+<meta property="og:title" content="JPS Shemá | Iglesia cristiana en Acacías, Meta">
+<meta property="og:description" content="Te esperamos los miércoles de 7 a 9 p. m. y los domingos de 10 a. m. a 1 p. m. en el Auditorio Cofrem, Acacías.">
+<meta property="og:url" content="https://jpsshema.com/">
+<meta property="og:image" content="https://jpsshema.com/reunion-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JPS Shemá | Iglesia cristiana en Acacías, Meta">
+<meta name="twitter:description" content="Miércoles 7 p. m. y domingos 10 a. m. en el Auditorio Cofrem, Acacías.">
+<meta name="twitter:image" content="https://jpsshema.com/reunion-1.jpg">
+<link rel="icon" href="logo-jps.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Church",
+  "name": "JPS Shemá",
+  "alternateName": "Iglesia cristiana JPS Shemá",
+  "description": "Iglesia cristiana en Acacías, Meta. Predicamos el evangelio de Jesús.",
+  "url": "https://jpsshema.com/",
+  "logo": "https://jpsshema.com/logo-jps.png",
+  "image": "https://jpsshema.com/reunion-1.jpg",
+  "telephone": "+57 313 432 8931",
+  "email": "jps.shema@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle 11 #24-05, Auditorio Cofrem",
+    "addressLocality": "Acacías",
+    "addressRegion": "Meta",
+    "addressCountry": "CO"
+  },
+  "areaServed": "Acacías, Meta",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "19:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Sunday", "opens": "10:00", "closes": "13:00"}
+  ],
+  "sameAs": [
+    "https://www.instagram.com/jps.shema",
+    "https://web.facebook.com/jps.shema7/",
+    "https://www.tiktok.com/@jps.shema",
+    "https://www.youtube.com/@jps.shema"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Anton&display=swap" rel="stylesheet">
-<!-- Calendly (popup de consejería) -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-<!-- Los links de Calendly y grupos de WhatsApp se editan en el
-     bloque CONFIG del script, al final del archivo. -->
+<!-- El link del grupo de WhatsApp se edita en el bloque CONFIG del script, al final del archivo. -->
 <style>
 :root{
   --b50:#eef3ff; --b100:#e0e9ff; --b200:#c5d6ff; --b300:#9fbaff; --b400:#6f97ff;
@@ -368,8 +414,41 @@ footer{
   display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
   font-size:.82rem;color:var(--b300);
 }
-.pi-link{color:var(--b300);transition:color .2s}
-.pi-link:hover{color:var(--glow)}
+/* tarjeta Pastoreo Inteligente (más visible, centrada para no chocar con el botón de Samuel) */
+.pi-card{
+  max-width:1200px;margin:2.5rem auto 0;display:flex;align-items:center;justify-content:center;gap:1.1rem;flex-wrap:wrap;
+  padding:1.3rem 1.6rem;border-radius:20px;text-align:center;
+  background:linear-gradient(110deg,rgba(34,211,238,.14),rgba(40,152,238,.16),rgba(139,92,246,.22));
+  border:1px solid rgba(56,189,248,.35);box-shadow:0 0 40px rgba(56,189,248,.12);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.pi-card:hover{transform:translateY(-3px);border-color:var(--glow);box-shadow:0 0 50px rgba(56,189,248,.28)}
+.pi-card img{height:42px;width:42px;border-radius:12px;background:#fff;padding:4px}
+.pi-card .pi-txt{font-size:1rem;color:var(--b100)}
+.pi-card .pi-txt b{color:#fff;font-family:'Space Grotesk';font-size:1.1rem}
+.pi-card .pi-cta{
+  background:linear-gradient(120deg,var(--b600),var(--azul),var(--violeta));color:#fff;font-weight:700;
+  padding:.6rem 1.3rem;border-radius:999px;font-size:.92rem;white-space:nowrap;box-shadow:0 6px 22px rgba(40,152,238,.45);
+}
+.foot-bottom{justify-content:center;text-align:center}
+
+/* chips de horario y edad en los grupos */
+.meta-grupo{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.meta-grupo span{font-size:.82rem;padding:.35rem .8rem;border-radius:999px;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.28);color:var(--b100)}
+.meta-grupo span b{color:#fff}
+
+/* sección de la app */
+.app-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;margin-top:1rem}
+.app-feats{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.8rem}
+.app-feats div{background:var(--glass);border:1px solid var(--glass-border);border-radius:16px;padding:.9rem 1rem;font-size:.92rem;color:var(--b200)}
+.app-feats b{display:block;color:#fff;font-family:'Space Grotesk';font-size:1rem;margin-bottom:.15rem}
+.app-phones{position:relative;display:flex;justify-content:center;gap:1rem}
+.app-phones img{width:48%;max-width:250px;filter:drop-shadow(0 25px 50px rgba(0,0,0,.55))}
+.app-phones img:nth-child(2){margin-top:3rem}
+.pasos-inst{display:flex;flex-direction:column;gap:.6rem;margin-top:1.4rem;font-size:.9rem;color:var(--b200)}
+.pasos-inst b{color:#fff}
+@media(max-width:980px){.app-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.app-feats{grid-template-columns:1fr}}
 
 /* ---------- whatsapp flotante ---------- */
 .wa-float{
@@ -416,6 +495,7 @@ footer{
   .grid-3,.grid-2,.cuentas,.dona-defs,.foot-grid{grid-template-columns:1fr}
   section{padding:4.5rem 1.2rem}
   .wa-label{display:none}
+  footer{padding-bottom:7.5rem}
 }
 </style>
 </head>
@@ -438,6 +518,7 @@ footer{
       <a href="#reuniones">Reuniones</a>
       <a href="#conectate">Conéctate</a>
       <a href="#escuela">Escuela</a>
+      <a href="#app">App</a>
       <a href="#oracion">Oración</a>
       <a href="#dona">Dona</a>
       <a class="btn-nav" href="https://pastoreointeligente.com/nuevo/jps-shema" target="_blank" rel="noopener">Soy nuevo ✦</a>
@@ -466,8 +547,8 @@ footer{
   </div>
 
   <div class="hero-meta">
-    <div><b>Miércoles · 7:00 PM</b> Auditorio Cofrem</div>
-    <div><b>Domingos · 10:00 AM</b> Auditorio Cofrem</div>
+    <div><b>Miércoles · 7:00 a 9:00 PM</b> Auditorio Cofrem</div>
+    <div><b>Domingos · 10:00 AM a 1:00 PM</b> Auditorio Cofrem</div>
     <div><b>@jps.shema</b> en todas las redes</div>
   </div>
 
@@ -522,13 +603,13 @@ footer{
     <div class="grid-2">
       <div class="card reunion-card reveal">
         <div class="dia">Miércoles</div>
-        <div class="hora">7:00 PM</div>
+        <div class="hora">7:00 a 9:00 PM</div>
         <div class="lugar">Auditorio Cofrem · Calle 11 #24-05</div>
         <span class="pin">📍 Acacías, Meta</span>
       </div>
       <div class="card reunion-card reveal">
         <div class="dia">Domingo</div>
-        <div class="hora">10:00 AM</div>
+        <div class="hora">10:00 AM a 1:00 PM</div>
         <div class="lugar">Auditorio Cofrem · Calle 11 #24-05</div>
         <span class="pin">📍 Acacías, Meta</span>
       </div>
@@ -564,8 +645,8 @@ footer{
         <span class="num">02</span>
         <div class="icono">🌱</div>
         <h3>Crecer</h3>
-        <p>Únete a nuestra Escuela de Formación y asiste a nuestras reuniones. Crece en tu fe con fundamentos sólidos y una comunidad que camina contigo.</p>
-        <a class="btn btn-ghost" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="#escuela">Conocer la Escuela →</a>
+        <p>Únete a la app de la iglesia: devocionales, retos, puntos y el discipulado, que es tu primer paso hacia la Escuela de Formación. Crece en tu fe con una comunidad que camina contigo.</p>
+        <a class="btn btn-ghost" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="app.html">Unirme a la aplicación →</a>
       </div>
       <div class="card reveal">
         <div class="media-ph" style="min-height:170px;margin-bottom:1.3rem"><img class="foto foto-top" src="servir.jpg" alt="Sirve con nuestro equipo" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><div class="ph-ico">📷</div>Foto: servir</div>
@@ -573,7 +654,7 @@ footer{
         <div class="icono">🙌</div>
         <h3>Servir</h3>
         <p>Únete a nuestro equipo de voluntarios para glorificar a Dios juntos. Hay un lugar para tus dones en la familia Shemá.</p>
-        <a class="btn btn-ghost" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="#impacto">Quiero servir →</a>
+        <a class="btn btn-ghost" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="https://pastoreointeligente.com/zonas/servicio" target="_blank" rel="noopener">Quiero servir →</a>
       </div>
     </div>
   </div>
@@ -596,29 +677,23 @@ footer{
     <div class="reveal">
       <div class="eyebrow">Grupos de conexión</div>
       <h2 class="title">Encuentra <span class="grad">tu gente</span></h2>
-      <p class="lead">La fe crece mejor en comunidad. Únete al grupo de WhatsApp que corresponde a tu etapa y no te pierdas ninguna actividad.</p>
+      <p class="lead">La fe crece mejor en comunidad. Encuentra el grupo de tu etapa y ven a conocernos.</p>
     </div>
-    <div class="grid-3">
-      <div class="card reveal">
-        <div class="media-ph" style="min-height:160px;margin-bottom:1.3rem"><img class="foto" src="grupo-mujeres.jpg" alt="Grupo de mujeres" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><div class="ph-ico">📷</div>Foto del grupo de mujeres</div>
-        <div class="icono">💜</div>
-        <h3>Mujeres</h3>
-        <p>Un espacio para crecer, sanar y florecer juntas en la presencia de Dios.</p>
-        <a class="btn btn-ghost grupo-link" data-grupo="mujeres" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="#" target="_blank" rel="noopener">Unirme al WhatsApp →</a>
-      </div>
+    <div class="grid-2">
       <div class="card reveal">
         <div class="media-ph" style="min-height:160px;margin-bottom:1.3rem"><img class="foto foto-top" src="grupo-adolescentes.jpg" alt="Grupo de adolescentes" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><div class="ph-ico">📷</div>Foto del grupo de adolescentes</div>
         <div class="icono">⚡</div>
         <h3>Adolescentes</h3>
         <p>Una generación que vive su fe con pasión, amistad y propósito.</p>
-        <a class="btn btn-ghost grupo-link" data-grupo="adolescentes" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="#" target="_blank" rel="noopener">Unirme al WhatsApp →</a>
+        <div class="meta-grupo"><span>🎂 <b>12 a 17 años</b></span><span>🗓️ <b>Domingos · 10:00 AM a 1:00 PM</b></span><span>📍 Auditorio Cofrem</span></div>
       </div>
       <div class="card reveal">
         <div class="media-ph" style="min-height:160px;margin-bottom:1.3rem"><img class="foto" src="grupo-jovenes.jpg" alt="Grupo de jóvenes adultos" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><div class="ph-ico">📷</div>Foto del grupo de jóvenes adultos</div>
         <div class="icono">🔥</div>
         <h3>Jóvenes adultos</h3>
-        <p>Hasta los 35 años. Comunidad, retos y crecimiento para esta etapa de la vida.</p>
-        <a class="btn btn-ghost grupo-link" data-grupo="jovenes" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="#" target="_blank" rel="noopener">Unirme al WhatsApp →</a>
+        <p>Comunidad, retos y crecimiento para esta etapa de la vida.</p>
+        <div class="meta-grupo"><span>🎂 <b>18 a 26 años</b></span><span>🗓️ <b>Sábados · 6:00 PM</b></span></div>
+        <a class="btn btn-ghost grupo-link" data-grupo="jovenes" style="margin-top:1.4rem;font-size:.9rem;padding:.7rem 1.4rem" href="https://chat.whatsapp.com/J6uWpndZ9Vn7iNzHrSwrHT" target="_blank" rel="noopener">Unirme al WhatsApp →</a>
       </div>
     </div>
   </div>
@@ -632,15 +707,43 @@ footer{
         <div class="eyebrow">Escuela de Formación</div>
         <h2 class="title">Formamos <span class="grad">discípulos</span>, no solo asistentes</h2>
         <p class="lead">Nuestra Escuela de Formación y Discípulos te lleva paso a paso: fundamentos de la fe, identidad en Cristo, descubrimiento de tus dones y preparación para servir y liderar.</p>
+        <p class="lead" style="margin-top:.8rem"><b style="color:var(--blanco)">Tu primer paso:</b> haz el discipulado en la app de la iglesia. Al terminarlo quedas listo para la Escuela de Formación.</p>
         <div style="display:flex;flex-direction:column;gap:.9rem;margin-top:1.8rem">
           <span class="chip">✦ Fundamentos de la fe</span>
           <span class="chip">✦ Identidad y propósito en Cristo</span>
           <span class="chip">✦ Dones y llamado al servicio</span>
           <span class="chip">✦ Formación de líderes y discípulos</span>
         </div>
-        <a class="btn btn-primary" style="margin-top:2rem" href="https://wa.me/573143159851?text=Hola%20Samuel%20%F0%9F%91%8B%20quiero%20informaci%C3%B3n%20sobre%20la%20Escuela%20de%20Formaci%C3%B3n%20de%20JPS%20Shem%C3%A1" target="_blank" rel="noopener">Quiero inscribirme →</a>
+        <a class="btn btn-primary" style="margin-top:2rem" href="app.html#discipulado">Empezar el discipulado en la app →</a>
       </div>
       <div class="media-ph reveal" style="min-height:420px"><img class="foto" src="escuela.jpg" alt="Escuela de Formación JPS Shemá" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><div class="ph-ico">📷</div><b>Foto de la Escuela de Formación</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APP ================= -->
+<section id="app" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="app-grid">
+      <div class="reveal">
+        <div class="eyebrow">La app de la iglesia</div>
+        <h2 class="title">Tu vida con Dios, <span class="grad">en tu celular</span></h2>
+        <p class="lead">Una app para toda la familia Shemá: hombres, mujeres, jóvenes y niños. No necesitas tienda de apps: se instala en segundos desde el navegador.</p>
+        <div class="app-feats">
+          <div><b>📖 Devocionales</b>Uno nuevo cada día para tu etapa.</div>
+          <div><b>🔥 Retos y puntos</b>Crece, gana puntos y sube de nivel.</div>
+          <div><b>🌱 Discipulado</b>Tu primer paso hacia la Escuela de Formación.</div>
+          <div><b>🤲 Quiero servir</b>Inscríbete en un área de servicio.</div>
+        </div>
+        <div class="hero-ctas" style="justify-content:flex-start;margin-top:1.8rem">
+          <a class="btn btn-primary" href="https://pastoreointeligente.com/entrar" target="_blank" rel="noopener">Descargar la app 📲</a>
+          <a class="btn btn-ghost" href="app.html">Ver cómo funciona →</a>
+        </div>
+      </div>
+      <div class="app-phones reveal">
+        <img src="app/cel-inicio.png" alt="Pantalla de inicio de la app de JPS Shemá" loading="lazy">
+        <img src="app/cel-retos.png" alt="Retos y puntos en la app de JPS Shemá" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
@@ -672,8 +775,8 @@ footer{
         <div class="eyebrow">Consejería pastoral</div>
         <h2 class="title">No tienes que <span class="grad">caminar solo</span></h2>
         <p class="lead">A veces necesitamos una conversación segura, sabia y confidencial. Nuestro equipo pastoral está disponible para acompañarte en decisiones, crisis, matrimonio, familia o tu vida espiritual.</p>
-        <a class="btn btn-primary" id="calendly-btn" style="margin-top:2rem" href="#" target="_blank" rel="noopener">Agendar mi cita 📅</a>
-        <p style="font-size:.82rem;color:var(--b300);margin-top:.9rem">Agenda en línea · confirmación automática en tu calendario.</p>
+        <a class="btn btn-primary" style="margin-top:2rem" href="https://wa.me/573143159851?text=Hola%20Samuel%20%F0%9F%91%8B%20quiero%20agendar%20una%20cita%20de%20consejer%C3%ADa%20pastoral" target="_blank" rel="noopener">Agendar mi cita 📅</a>
+        <p style="font-size:.82rem;color:var(--b300);margin-top:.9rem">Samuel, nuestro asistente, te ayuda a agendarla por WhatsApp.</p>
       </div>
     </div>
   </div>
@@ -739,7 +842,7 @@ footer{
       <p>Si quieres hacer parte de estos impactos sociales — donando o haciendo voluntariado — contáctanos. Hay un lugar para ti en este equipo.</p>
       <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;position:relative;z-index:1">
         <a class="btn btn-primary" href="#dona">Quiero donar 💙</a>
-        <a class="btn btn-ghost" href="#escuela">Hacer parte del equipo · Escuela de Formación →</a>
+        <a class="btn btn-ghost" href="https://pastoreointeligente.com/zonas/evangelismo" target="_blank" rel="noopener">Hacer parte del equipo · Inscribirme en Evangelismo →</a>
       </div>
     </div>
   </div>
@@ -858,22 +961,27 @@ footer{
     </div>
     <div>
       <h4>Reuniones</h4>
-      <p>Miércoles · 7:00 PM<br>Auditorio Cofrem, Cll 11 #24-05</p>
-      <p>Domingos · 10:00 AM<br>Auditorio Cofrem, Cll 11 #24-05</p>
+      <p>Miércoles · 7:00 a 9:00 PM<br>Auditorio Cofrem, Cll 11 #24-05</p>
+      <p>Domingos · 10:00 AM a 1:00 PM<br>Auditorio Cofrem, Cll 11 #24-05</p>
     </div>
     <div>
       <h4>Enlaces</h4>
       <a href="https://pastoreointeligente.com/nuevo/jps-shema" target="_blank" rel="noopener">Soy nuevo</a>
       <a href="#grupos">Grupos de conexión</a>
       <a href="#escuela">Escuela de Formación</a>
+      <a href="app.html">La app de la iglesia</a>
       <a href="#consejeria">Consejería</a>
       <a href="#oracion">Muro de oración</a>
       <a href="#dona">Diezmos y ofrendas</a>
     </div>
   </div>
+  <a class="pi-card" href="https://pastoreointeligente.com/" target="_blank" rel="noopener">
+    <img src="app/pastoreo-emblema.png" alt="Pastoreo Inteligente" onerror="this.remove()">
+    <span class="pi-txt">Iglesia gestionada con <b>Pastoreo Inteligente</b></span>
+    <span class="pi-cta">Descubre cómo ✦</span>
+  </a>
   <div class="foot-bottom">
     <span>© <span id="year"></span> JPS Shemá · Acacías, Meta, Colombia</span>
-    <a class="pi-link" href="https://pastoreointeligente.com/" target="_blank" rel="noopener">Iglesia gestionada con Pastoreo Inteligente ✦ — descubre cómo</a>
   </div>
 </footer>
 
@@ -888,11 +996,8 @@ footer{
 <script>
 /* ============ CONFIG — reemplaza estos links cuando los tengas ============ */
 const CONFIG = {
-  calendly: "https://calendly.com/jpsshema/consejeria-pastoral",
   grupos: {
-    mujeres: "https://chat.whatsapp.com/JFMWLlzJ0rHJdlLRLS7dYu",
-    adolescentes: "https://chat.whatsapp.com/J6uWpndZ9Vn7iNzHrSwrHT",
-    jovenes: "https://chat.whatsapp.com/CGTHIUCW16nJdu4vM7fVLY"
+    jovenes: "https://chat.whatsapp.com/J6uWpndZ9Vn7iNzHrSwrHT"
   },
   waGeneral: "https://wa.me/573143159851"
 };
@@ -905,17 +1010,6 @@ document.querySelectorAll(".grupo-link").forEach(a => {
   a.href = (link && link !== "#")
     ? link
     : CONFIG.waGeneral + "?text=" + encodeURIComponent("Hola Samuel 👋 quiero unirme al grupo de " + g + " de JPS Shemá");
-});
-// Consejería: abre el popup de Calendly (con los colores de la marca);
-// si el script no cargó, abre Calendly en una pestaña nueva.
-const cal = document.getElementById("calendly-btn");
-const CAL_POPUP = CONFIG.calendly + "?hide_event_type_details=1&background_color=002179&text_color=ffffff&primary_color=00aeff";
-cal.href = CONFIG.calendly;
-cal.addEventListener("click", e => {
-  if (window.Calendly) {
-    e.preventDefault();
-    Calendly.initPopupWidget({ url: CAL_POPUP });
-  }
 });
 
 // Menú móvil
